@@ -64,3 +64,5 @@ responsibly and follow the rules of the communities where you share your
 content.
 
 This project is not affiliated with RobTop Games or the official Geode Team.
+
+Credits: ORIGINALLY MADE BY Zilko. This one was made from Camellia's port.
