@@ -1,4 +1,4 @@
-# xdBot (closed)
+# xdBot
 
 ![xdBot logo](logo.png)
 
